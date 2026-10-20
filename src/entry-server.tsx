@@ -152,11 +152,14 @@ function jsonLdFor(path: string, lang: Lang) {
         {
           ...AUTHOR,
           "@id": `${ORIGIN}/#person`,
-          jobTitle: "Frontend Engineer",
+          jobTitle: "Full-Stack Engineer",
           knowsAbout: [
             "React",
             "TypeScript",
             "Next.js",
+            "PHP",
+            "Laravel",
+            "SQL",
             "Web Performance",
             "Frontend Architecture",
           ],
