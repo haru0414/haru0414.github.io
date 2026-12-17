@@ -24,6 +24,7 @@ import linkleDetail from "../assets/images/linkle/03-detail.webp";
 import linkleProposals from "../assets/images/linkle/04-proposals.webp";
 import linkleHistory from "../assets/images/linkle/05-history.webp";
 import linklePlayer from "../assets/images/linkle/06-player.webp";
+import nday3dOverview from "../assets/images/nday-3d/01-overview.webp";
 
 // 只放結構性 / 非翻譯資料；標題為風格化英文保留。
 // 描述（desc / full）依 id 放在 i18n：t(`projects.${id}.desc` | `.full`)。
@@ -76,8 +77,8 @@ export const projects: ProjectData[] = [
     year: "2024",
     color: "var(--color-teal)",
     techStack: [
-      "Next.js 14",
-      "React",
+      "Next.js 15",
+      "React 19",
       "TypeScript",
       "TapPay",
       "LINE LIFF",
@@ -102,6 +103,8 @@ export const projects: ProjectData[] = [
       "MUI",
       "WebSocket",
       "LINE Webhook",
+      "FB / IG Webhook",
+      "AI Agent",
     ],
   },
   {
@@ -191,6 +194,7 @@ export const projects: ProjectData[] = [
       "Firebase Analytics",
       "Crashlytics",
       "EAS Build",
+      "EAS Update (OTA)",
       "iOS / Android",
     ],
     // App Store 上架用的行銷圖，本身已含手機構圖，走並排網格而非手機外框
@@ -276,5 +280,39 @@ export const projects: ProjectData[] = [
       linkleHistory,
       linklePlayer,
     ].map((src) => ({ src, w: 1400, h: 826 })),
+  },
+  {
+    id: "14",
+    title: "INSPECTION REPORT 3D",
+    year: "2026",
+    color: "#0891b2",
+    techStack: [
+      "Three.js",
+      "Next.js 15",
+      "React 19",
+      "TypeScript",
+      "Laravel",
+      "Swoole Task",
+      "PDF",
+    ],
+    liveUrl: "https://www.nday.com.tw/immediate/3d/",
+    screenshots: [{ src: nday3dOverview, w: 1400, h: 875 }],
+  },
+  {
+    id: "15",
+    title: "OPS & SECURITY ARC",
+    year: "2026",
+    color: "#475569",
+    techStack: [
+      "Docker (multi-arch)",
+      "GitLab CI",
+      "GCP",
+      "OpenResty / Nginx",
+      "MariaDB",
+      "PHP 8.4",
+      "Laravel 12",
+      "Node 22",
+      "Slack Alerts",
+    ],
   },
 ];
